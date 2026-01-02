@@ -1,0 +1,14 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+description = "Spec-Driven AI-Native Todo Application - Phase I In-Memory Console App"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
