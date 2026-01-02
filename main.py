@@ -1,4 +1,4 @@
-claudedef main():
+def main():
     print("Hello from todo-app!")
 
 
